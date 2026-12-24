@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Captured or generated print data
+*.bin
+*.pbm
+*.log
+
+*.pkg
+*.zip
+*.deb
+*.rpm
+vendor/
+
+# Editor, desktop and local tool files
+.vscode/
+.idea/
+*.swp
+*~
+.directory
+.DS_Store
+.claude/
+.env

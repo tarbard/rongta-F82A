@@ -1,0 +1,67 @@
+*PPD-Adobe: "4.3"
+*FormatVersion: "4.3"
+*FileVersion: "1.0"
+*LanguageVersion: English
+*LanguageEncoding: ISOLatin1
+*PCFileName: "F82A.PPD"
+*Manufacturer: "Rongta"
+*Product: "(F82A)"
+*ModelName: "Rongta F82A"
+*ShortNickName: "Rongta F82A"
+*NickName: "Rongta F82A, open source filter 1.0"
+*PSVersion: "(3010.000) 0"
+*LanguageLevel: "3"
+*ColorDevice: False
+*DefaultColorSpace: Gray
+*FileSystem: False
+*Throughput: "1"
+*LandscapeOrientation: Plus90
+*TTRasterizer: Type42
+*cupsVersion: 2.4
+*cupsManualCopies: True
+*cupsFilter2: "application/vnd.cups-pdf application/vnd.rongta-f82a 0 f82a"
+*DefaultResolution: 203dpi
+
+*OpenUI *PageSize/Paper Size: PickOne
+*OrderDependency: 10 AnySetup *PageSize
+*DefaultPageSize: A4
+*PageSize A4/A4: "<</PageSize[595 842]/ImagingBBox null>>setpagedevice"
+*PageSize A5/A5: "<</PageSize[420 595]/ImagingBBox null>>setpagedevice"
+*PageSize Letter/US Letter: "<</PageSize[612 792]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageSize
+
+*OpenUI *PageRegion/Paper Size: PickOne
+*OrderDependency: 10 AnySetup *PageRegion
+*DefaultPageRegion: A4
+*PageRegion A4/A4: "<</PageSize[595 842]/ImagingBBox null>>setpagedevice"
+*PageRegion A5/A5: "<</PageSize[420 595]/ImagingBBox null>>setpagedevice"
+*PageRegion Letter/US Letter: "<</PageSize[612 792]/ImagingBBox null>>setpagedevice"
+*CloseUI: *PageRegion
+
+*DefaultImageableArea: A4
+*ImageableArea A4/A4: "13.76 8 581.24 834"
+*ImageableArea A5/A5: "0.00 8 420.00 587"
+*ImageableArea Letter/US Letter: "22.26 8 589.74 784"
+*DefaultPaperDimension: A4
+*PaperDimension A4/A4: "595 842"
+*PaperDimension A5/A5: "420 595"
+*PaperDimension Letter/US Letter: "612 792"
+
+*OpenUI *Darkness/Darkness: PickOne
+*OrderDependency: 20 AnySetup *Darkness
+*DefaultDarkness: 8
+*Darkness 4/Light: ""
+*Darkness 8/Normal: ""
+*Darkness 12/Dark: ""
+*Darkness 15/Darkest: ""
+*CloseUI: *Darkness
+
+*OpenUI *TrimBlank/Skip blank space at end of page (roll paper): Boolean
+*OrderDependency: 30 AnySetup *TrimBlank
+*DefaultTrimBlank: False
+*TrimBlank False/Off: ""
+*TrimBlank True/On: ""
+*CloseUI: *TrimBlank
+
+*DefaultFont: Courier
+*Font Courier: Standard "(002.004S)" Standard ROM
